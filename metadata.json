@@ -1,0 +1,5 @@
+{
+  "name": "Copy of WeChat Article Formatter",
+  "description": "An AI-powered tool that formats raw text into WeChat Official Account compatible HTML with inline styles, powered by Gemini.",
+  "requestFramePermissions": []
+}
